@@ -32,10 +32,3 @@
 3. Pushed it to GitHub
 4. Opened a Pull Request and used Squash and merge
 5. Switched to `main`, ran `git pull`, deleted the old branch
-
-## 5. Mistakes or surprises
-- (Write anything that confused you or errored, and how you fixed it.
-  Example: what happened with `git branch -d` after a squash merge?)
-
-## 6. Questions I still have
-- (Write at least one real question.)
