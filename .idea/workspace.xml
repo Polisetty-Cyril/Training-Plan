@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a7d7a39c-cae0-4c79-8cc5-93cc7ee8d2d9" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Polisetty-Cyril"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Polisetty-Cyril/Training-Plan.git",
+    "accountId": "d37b4ac4-ec6b-4420-8beb-bd4fc53992b0"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000096288" />
+      <entry key="MS500" value="1.026892862502215" />
+      <entry key="S2" value="1.8831868984906859" />
+      <entry key="S5" value="4.0099064653836205" />
+      <entry key="S10" value="6.70219285845155" />
+      <entry key="S30" value="15.097802871336237" />
+      <entry key="S60" value="27.013339832549423" />
+      <entry key="M2" value="46.918511300342296" />
+      <entry key="M5" value="81.59600207934496" />
+      <entry key="M10" value="105.34035629002885" />
+      <entry key="M15" value="115.93743655686295" />
+      <entry key="M30" value="128.35880442605537" />
+      <entry key="H1" value="135.37371896607863" />
+      <entry key="H2" value="139.10656865763343" />
+      <entry key="H4" value="141.0327044617541" />
+      <entry key="D1" value="142.669214912016" />
+      <entry key="W1" value="142.9526733218672" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.2210847278596864E-61" />
+      <entry key="MS500" value="8.41559474827455E-13" />
+      <entry key="S2" value="9.577990730863499E-4" />
+      <entry key="S5" value="0.0625855341992136" />
+      <entry key="S10" value="0.2780541669099139" />
+      <entry key="S30" value="1.2634888419220942" />
+      <entry key="S60" value="2.738430611618528" />
+      <entry key="M2" value="5.717174314181033" />
+      <entry key="M5" value="11.974867312459708" />
+      <entry key="M10" value="16.557096257612887" />
+      <entry key="M15" value="18.635871431687494" />
+      <entry key="M30" value="21.089688580832647" />
+      <entry key="H1" value="22.481967755348467" />
+      <entry key="H2" value="23.22446607389039" />
+      <entry key="H4" value="23.607998858075124" />
+      <entry key="D1" value="23.934069268878233" />
+      <entry key="W1" value="23.990566577980687" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.022405550755877385" />
+      <entry key="MS500" value="0.4740929360672001" />
+      <entry key="S2" value="1.4831122715842713" />
+      <entry key="S5" value="3.6835577194274194" />
+      <entry key="S10" value="6.611379963289871" />
+      <entry key="S30" value="15.998460947158211" />
+      <entry key="S60" value="29.38786068229796" />
+      <entry key="M2" value="52.292040039580456" />
+      <entry key="M5" value="93.31560624316805" />
+      <entry key="M10" value="121.7292363183294" />
+      <entry key="M15" value="134.44911333058127" />
+      <entry key="M30" value="149.3793466595639" />
+      <entry key="H1" value="157.81912643701452" />
+      <entry key="H2" value="162.31222637884736" />
+      <entry key="H4" value="164.63116293226798" />
+      <entry key="D1" value="166.60167483386556" />
+      <entry key="W1" value="166.94300951607966" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NXsalhZzKMN7WyvxQkJIdImV3e" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.CustomerApiApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/cyrilpolisetty/Documents/Work/Traning-Plan",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="CustomerApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="customer-api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.customerapi.CustomerApiApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.customerapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.CustomerApiApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.13037.15" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.13037.15" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a7d7a39c-cae0-4c79-8cc5-93cc7ee8d2d9" name="Changes" comment="" />
+      <created>1797404811975</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797404811975</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="origin/main" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
