@@ -4,6 +4,9 @@ import com.example.customerapi.dto.CustomerRequest;
 import com.example.customerapi.dto.CustomerResponse;
 import com.example.customerapi.service.CustomerService;
 import jakarta.validation.Valid;
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.Max;
+import com.example.customerapi.dto.PageResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -28,8 +31,16 @@ public class CustomerController {
     }
 
     @GetMapping
-    public List<CustomerResponse> list(){
-        return service.findAll();
+    public PageResponse<CustomerResponse> list(
+            @RequestParam(name = "name", required = false) String name,
+            @RequestParam(name = "email", required = false) String email,
+            @RequestParam(name = "page", defaultValue = "0")
+            @Min(value = 0, message = "page must be 0 or greater") int page,
+            @RequestParam(name = "size", defaultValue = "10")
+            @Min(value = 1, message = "size must be at least 1")
+            @Max(value = 100, message = "size must be at most 100") int size
+    ){
+        return service.search(name, email, page, size);
     }
 
     @GetMapping("/{id}")
