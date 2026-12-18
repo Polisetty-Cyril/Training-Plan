@@ -1,13 +1,11 @@
 package com.example.customerapi.controller;
 
 import com.example.customerapi.dto.CustomerRequest;
-import com.example.customerapi.dto.CustomerRespone;
-import com.example.customerapi.model.Customer;
+import com.example.customerapi.dto.CustomerResponse;
 import com.example.customerapi.service.CustomerService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.stereotype.Repository;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -24,23 +22,23 @@ public class CustomerController {
     }
 
     @PostMapping
-    public ResponseEntity<CustomerRespone> create(@Valid @RequestBody CustomerRequest request){
-        CustomerRespone created = service.create(request);
+    public ResponseEntity<CustomerResponse> create(@Valid @RequestBody CustomerRequest request){
+        CustomerResponse created = service.create(request);
         return ResponseEntity.created(URI.create("/api/customers/" + created.id())).body(created);
     }
 
     @GetMapping
-    public List<CustomerRespone> list(){
+    public List<CustomerResponse> list(){
         return service.findAll();
     }
 
     @GetMapping("/{id}")
-    public CustomerRespone get(@PathVariable("id") Long id){
+    public CustomerResponse get(@PathVariable("id") Long id){
         return service.findById(id);
     }
 
     @PutMapping("/{id}")
-    public CustomerRespone update(@PathVariable("id") Long id, @Valid @RequestBody CustomerRequest request){
+    public CustomerResponse update(@PathVariable("id") Long id, @Valid @RequestBody CustomerRequest request){
         return service.update(id, request);
     }
 
