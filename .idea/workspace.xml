@@ -6,8 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="a7d7a39c-cae0-4c79-8cc5-93cc7ee8d2d9" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Customer-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day-02-Java-and-Maven/bank-app/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Day-02-Java-and-Maven/bank-app/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2414840822312114" />
-      <entry key="MS500" value="1.7526233737055337" />
-      <entry key="S2" value="1.9314175686297033" />
-      <entry key="S5" value="1.97198098802586" />
-      <entry key="S10" value="1.9859013545494835" />
-      <entry key="S30" value="2.08653553769224" />
-      <entry key="S60" value="3.4364914460767335" />
-      <entry key="M2" value="9.089272279106797" />
-      <entry key="M5" value="25.681996304463297" />
-      <entry key="M10" value="53.880652288904464" />
-      <entry key="M15" value="82.37523969923873" />
-      <entry key="M30" value="147.99588680760218" />
-      <entry key="H1" value="215.93490967950206" />
-      <entry key="H2" value="268.3536867910253" />
-      <entry key="H4" value="306.24445535549245" />
-      <entry key="D1" value="569.7536954316811" />
-      <entry key="W1" value="862.9330368210498" />
+      <entry key="MS100" value="1.6581474827486824" />
+      <entry key="MS500" value="3.147161031896707" />
+      <entry key="S2" value="3.7543335839125698" />
+      <entry key="S5" value="3.89877177997473" />
+      <entry key="S10" value="3.9488873800173123" />
+      <entry key="S30" value="4.073709827897829" />
+      <entry key="S60" value="5.427143154158917" />
+      <entry key="M2" value="11.078460465065234" />
+      <entry key="M5" value="27.67046433217831" />
+      <entry key="M10" value="55.86876198767044" />
+      <entry key="M15" value="84.36318709155111" />
+      <entry key="M30" value="149.98510982669876" />
+      <entry key="H1" value="217.92706190068304" />
+      <entry key="H2" value="270.34881415549074" />
+      <entry key="H4" value="308.24167613872095" />
+      <entry key="D1" value="571.7528347930748" />
+      <entry key="W1" value="864.9328507034752" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.313137144877556E-101" />
-      <entry key="S2" value="8.171319898795863E-26" />
-      <entry key="S5" value="1.0919159152987777E-10" />
-      <entry key="S10" value="1.7126038747432222E-5" />
-      <entry key="S30" value="0.11058874841483926" />
-      <entry key="S60" value="1.6084717664171897" />
-      <entry key="M2" value="7.723347103799012" />
-      <entry key="M5" value="23.615688308978076" />
-      <entry key="M10" value="43.64967843152006" />
-      <entry key="M15" value="60.86830944951681" />
-      <entry key="M30" value="97.69944569910072" />
-      <entry key="H1" value="134.26363840135437" />
-      <entry key="H2" value="161.7530868731575" />
-      <entry key="H4" value="180.23678383811873" />
-      <entry key="D1" value="263.3598565273064" />
-      <entry key="W1" value="349.7895060942206" />
+      <entry key="MS500" value="3.3235788702301174E-101" />
+      <entry key="S2" value="7.65588486243726E-26" />
+      <entry key="S5" value="1.0638256766129687E-10" />
+      <entry key="S10" value="1.690431427845211E-5" />
+      <entry key="S30" value="0.11010942337982088" />
+      <entry key="S60" value="1.6049821798719393" />
+      <entry key="M2" value="7.714964637188994" />
+      <entry key="M5" value="23.605432537282393" />
+      <entry key="M10" value="43.64019935677072" />
+      <entry key="M15" value="60.85949691968401" />
+      <entry key="M30" value="97.692372967386" />
+      <entry key="H1" value="134.25877845627733" />
+      <entry key="H2" value="161.7501593559181" />
+      <entry key="H4" value="180.23515280686757" />
+      <entry key="D1" value="263.3594593185469" />
+      <entry key="W1" value="349.7894307277362" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.215934709268326" />
-      <entry key="MS500" value="1.745349553972232" />
-      <entry key="S2" value="1.9294104772545384" />
-      <entry key="S5" value="1.9711610347261987" />
-      <entry key="S10" value="1.985497175618196" />
-      <entry key="S30" value="2.181383165141705" />
-      <entry key="S60" value="4.94985763874421" />
-      <entry key="M2" value="16.614074650092185" />
-      <entry key="M5" value="49.08132267785245" />
-      <entry key="M10" value="97.34553280691235" />
-      <entry key="M15" value="143.0771537648282" />
-      <entry key="M30" value="245.56417296562748" />
-      <entry key="H1" value="350.1080276680911" />
-      <entry key="H2" value="430.0518666536899" />
-      <entry key="H4" value="486.45042287567526" />
-      <entry key="D1" value="833.1052091659627" />
-      <entry key="W1" value="1212.720834822449" />
+      <entry key="MS100" value="1.5814536729977853" />
+      <entry key="MS500" value="3.1113368017301015" />
+      <entry key="S2" value="3.743588322384088" />
+      <entry key="S5" value="3.894310205730041" />
+      <entry key="S10" value="3.9466371289304565" />
+      <entry key="S30" value="4.167524777364781" />
+      <entry key="S60" value="6.936914739767374" />
+      <entry key="M2" value="18.59494004110961" />
+      <entry key="M5" value="51.0595665344028" />
+      <entry key="M10" value="99.32417237613167" />
+      <entry key="M15" value="145.05629192616775" />
+      <entry key="M30" value="247.54632235142876" />
+      <entry key="H1" value="352.09531802231817" />
+      <entry key="H2" value="432.0440648953976" />
+      <entry key="H4" value="488.44601160688" />
+      <entry key="D1" value="835.1039511145716" />
+      <entry key="W1" value="1214.720573307814" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,10 +120,12 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Maven.bank-app [clean].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.CustomerApiApplication (1).executor": "Run",
     "Spring Boot.CustomerApiApplication.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
@@ -147,10 +152,24 @@
       <recent name="com.example.customerapi" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Spring Boot.CustomerApiApplication (1)">
+    <configuration name="CustomerApiApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="customer-api (1) (com.example)" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.customerapi.CustomerApiApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.customerapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="CustomerApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
-      <module name="customer-api" />
+      <module name="bank-app" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.customerapi.CustomerApiApplication" />
       <extension name="coverage">
         <pattern>
@@ -164,6 +183,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.CustomerApiApplication (1)" />
         <item itemvalue="Spring Boot.CustomerApiApplication" />
       </list>
     </recent_temporary>
@@ -171,7 +191,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
       </set>
     </attachedChunks>
   </component>

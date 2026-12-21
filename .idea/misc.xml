@@ -6,6 +6,7 @@
       <list>
         <option value="$PROJECT_DIR$/Day-03-customer-api/pom.xml" />
         <option value="$PROJECT_DIR$/Day-02-Java-and-Maven/bank-app/pom.xml" />
+        <option value="$PROJECT_DIR$/Customer-api/pom.xml" />
       </list>
     </option>
   </component>
