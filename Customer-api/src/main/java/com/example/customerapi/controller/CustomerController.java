@@ -11,7 +11,6 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
 import java.net.URI;
 
 @RestController
@@ -34,13 +33,14 @@ public class CustomerController {
     public PageResponse<CustomerResponse> list(
             @RequestParam(name = "name", required = false) String name,
             @RequestParam(name = "email", required = false) String email,
+            @RequestParam(name = "phone", required = false) String phone,
             @RequestParam(name = "page", defaultValue = "0")
             @Min(value = 0, message = "page must be 0 or greater") int page,
             @RequestParam(name = "size", defaultValue = "10")
             @Min(value = 1, message = "size must be at least 1")
             @Max(value = 100, message = "size must be at most 100") int size
     ){
-        return service.search(name, email, page, size);
+        return service.search(name, email, phone, page, size);
     }
 
     @GetMapping("/{id}")

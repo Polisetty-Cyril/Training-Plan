@@ -44,10 +44,11 @@ public class CustomerService {
         }
     }
 
-    public PageResponse<CustomerResponse> search(String name, String email, int page, int size){
+    public PageResponse<CustomerResponse> search(String name, String email, String phone, int page, int size){
         List<Customer> matches = repository.findAll().stream()
                 .filter(c -> matchesText(c.name(), name))
                 .filter(c -> matchesText(c.email(), email))
+                .filter(c -> matchesText(c.phone(), phone))
                 .sorted(Comparator.comparing(Customer::id))
                 .toList();
 
