@@ -6,11 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="a7d7a39c-cae0-4c79-8cc5-93cc7ee8d2d9" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/CustomerApiApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/CustomerApiApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/controller/CustomerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/controller/CustomerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/service/CustomerService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/src/main/java/com/example/customerapi/service/CustomerService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Customer-api/src/test/java/com/example/customerapi/CustomerApiApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/src/test/java/com/example/customerapi/CustomerApiApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Customer-api/src/test/java/com/example/customerapi/service/CustomerServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Customer-api/src/test/java/com/example/customerapi/service/CustomerServiceTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000265162825942" />
-      <entry key="S2" value="1.2690464658185376" />
-      <entry key="S5" value="2.331412539520157" />
-      <entry key="S10" value="3.7400382759873465" />
-      <entry key="S30" value="7.143455610830886" />
-      <entry key="S60" value="10.360302428234995" />
-      <entry key="M2" value="14.306329624816698" />
-      <entry key="M5" value="21.303226043346307" />
-      <entry key="M10" value="26.480565615621487" />
-      <entry key="M15" value="28.902032412807856" />
-      <entry key="M30" value="34.80963492676598" />
-      <entry key="H1" value="73.03592011060297" />
-      <entry key="H2" value="188.0931267776717" />
-      <entry key="H4" value="346.3244779813989" />
-      <entry key="D1" value="804.9568405595809" />
-      <entry key="W1" value="1169.7268188486364" />
+      <entry key="MS100" value="1.1821832695053662" />
+      <entry key="MS500" value="2.6988211568819285" />
+      <entry key="S2" value="7.766777492593081" />
+      <entry key="S5" value="12.319032782064966" />
+      <entry key="S10" value="15.514411329601373" />
+      <entry key="S30" value="21.350411666588993" />
+      <entry key="S60" value="24.477771607115947" />
+      <entry key="M2" value="27.09004383902988" />
+      <entry key="M5" value="34.11615806296573" />
+      <entry key="M10" value="43.85839765375866" />
+      <entry key="M15" value="49.955833975187076" />
+      <entry key="M30" value="60.947406159021995" />
+      <entry key="H1" value="98.83992556085549" />
+      <entry key="H2" value="211.1282148728934" />
+      <entry key="H4" value="370.34807030751915" />
+      <entry key="D1" value="836.293977977275" />
+      <entry key="W1" value="1204.7585719781976" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="8.597913862427364E-28" />
-      <entry key="MS500" value="3.8862660583358366E-6" />
-      <entry key="S2" value="0.057076480504491676" />
-      <entry key="S5" value="0.5012625509054213" />
-      <entry key="S10" value="1.156845417460317" />
-      <entry key="S30" value="2.487545502783864" />
-      <entry key="S60" value="3.7992249485329834" />
-      <entry key="M2" value="5.955578266766976" />
-      <entry key="M5" value="10.627478847157274" />
-      <entry key="M10" value="14.181864255828794" />
-      <entry key="M15" value="15.824459455066771" />
-      <entry key="M30" value="20.00558425092038" />
-      <entry key="H1" value="47.548664394228524" />
-      <entry key="H2" value="126.81892836485491" />
-      <entry key="H4" value="231.4788346006664" />
-      <entry key="D1" value="454.7045577768721" />
-      <entry key="W1" value="581.9578183984717" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.373229846814199E-110" />
+      <entry key="S5" value="2.562717646829468E-44" />
+      <entry key="S10" value="2.615731005791428E-22" />
+      <entry key="S30" value="1.5154569961112442E-7" />
+      <entry key="S60" value="9.377375353662478E-4" />
+      <entry key="M2" value="0.09356578858309109" />
+      <entry key="M5" value="2.017936554462792" />
+      <entry key="M10" value="6.179764899766986" />
+      <entry key="M15" value="9.095389529676439" />
+      <entry key="M30" value="15.166921847467842" />
+      <entry key="H1" value="41.40105682631992" />
+      <entry key="H2" value="118.33702079499363" />
+      <entry key="H4" value="223.6039974996549" />
+      <entry key="D1" value="452.0890832714697" />
+      <entry key="W1" value="581.4784297396594" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007976657232087448" />
-      <entry key="MS500" value="0.38077140458374464" />
-      <entry key="S2" value="1.0867423110774157" />
-      <entry key="S5" value="2.632716709798846" />
-      <entry key="S10" value="4.707412736661661" />
-      <entry key="S30" value="9.496541514647683" />
-      <entry key="S60" value="14.051351939244983" />
-      <entry key="M2" value="20.14745194750239" />
-      <entry key="M5" value="31.80643908132554" />
-      <entry key="M10" value="40.56683844532624" />
-      <entry key="M15" value="44.65224817311879" />
-      <entry key="M30" value="54.76893641190177" />
-      <entry key="H1" value="120.5423653980973" />
-      <entry key="H2" value="314.8644400372051" />
-      <entry key="H4" value="577.7619412325062" />
-      <entry key="D1" value="1259.6474893469735" />
-      <entry key="W1" value="1751.6819625380938" />
+      <entry key="MS100" value="1.1430961923753973" />
+      <entry key="MS500" value="2.6781075021521743" />
+      <entry key="S2" value="7.748305470407861" />
+      <entry key="S5" value="12.3055084762077" />
+      <entry key="S10" value="15.49919045176965" />
+      <entry key="S30" value="21.334254505811682" />
+      <entry key="S60" value="24.466960749419375" />
+      <entry key="M2" value="27.17266815227137" />
+      <entry key="M5" value="36.10207493152424" />
+      <entry key="M10" value="49.990068458806874" />
+      <entry key="M15" value="59.00353633693531" />
+      <entry key="M30" value="76.07629407464894" />
+      <entry key="H1" value="140.20262240027176" />
+      <entry key="H2" value="329.4199713531766" />
+      <entry key="H4" value="593.9116781539225" />
+      <entry key="D1" value="1288.36916005091" />
+      <entry key="W1" value="1786.2343188648263" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -120,6 +115,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.CustomerControllerTest.shouldReturn200AndCustomerWhenIdExists.executor": "Run",
     "Maven.bank-app [clean].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -153,6 +149,22 @@
     </key>
   </component>
   <component name="RunManager" selected="Spring Boot.CustomerApiApplication (1)">
+    <configuration name="CustomerControllerTest.shouldReturn200AndCustomerWhenIdExists" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="customer-api (1) (com.example)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.customerapi.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.customerapi.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.example.customerapi.controller.CustomerControllerTest" />
+      <option name="METHOD_NAME" value="shouldReturn200AndCustomerWhenIdExists" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="CustomerApiApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
       <module name="customer-api (1) (com.example)" />
@@ -167,24 +179,10 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CustomerApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
-      <module name="bank-app" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.customerapi.CustomerApiApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.example.customerapi.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.CustomerControllerTest.shouldReturn200AndCustomerWhenIdExists" />
         <item itemvalue="Spring Boot.CustomerApiApplication (1)" />
-        <item itemvalue="Spring Boot.CustomerApiApplication" />
       </list>
     </recent_temporary>
   </component>
